@@ -20,6 +20,7 @@ _BUILTIN: dict[str, str] = {
     "avatar": "lingtai.core.avatar",
     "daemon": "lingtai.core.daemon",
     "mcp": "lingtai.core.mcp",
+    "cbea_finance": "lingtai.core.cbea_finance",
     "read": "lingtai.core.read",
     "write": "lingtai.core.write",
     "edit": "lingtai.core.edit",
@@ -126,6 +127,7 @@ def get_all_providers() -> dict[str, dict]:
         "vision": ".vision",
         "avatar": "lingtai.core.avatar",
         "daemon": "lingtai.core.daemon",
+        "cbea_finance": "lingtai.core.cbea_finance",
     }
     result = {}
     for name, module_path in _USER_FACING.items():
